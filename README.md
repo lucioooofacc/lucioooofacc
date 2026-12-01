@@ -32,7 +32,6 @@
 lucio@facchin:
 # -------------
 OS:        Linux
-Shell:     zsh
 Host:      Paysandú, Uruguay
 Kernel:    ITSP / IT Bilingüe
 Uptime:    en GitHub desde ago 2025

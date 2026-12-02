@@ -47,9 +47,9 @@ Idiomas:   Español (nativo), Inglés (C1)
 
 Repos:     7
 Followers: 6
-Commits:   590
+Commits:   591
 PRs:       212
-Contribuciones último año: 836
+Contribuciones último año: 837
 
 # --[ lenguajes (bytes en repos públicos propios) ]---------------------------
   JavaScript: "###########################............."  # 68.7%

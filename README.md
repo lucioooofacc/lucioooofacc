@@ -45,11 +45,11 @@ Hardware:  Arduino, Redes, Packet Tracer
 Design:    Figma, DaVinci Resolve, GIMP
 Idiomas:   Español (nativo), Inglés (C1)
 
-Repos:     8
+Repos:     9
 Followers: 6
 Commits:   598
-PRs:       215
-Contribuciones último año: 849
+PRs:       216
+Contribuciones último año: 851
 
 # --[ lenguajes (bytes en repos públicos propios) ]---------------------------
   JavaScript: "###########################............."  # 67.6%
